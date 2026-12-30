@@ -1,115 +1,34 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ff91a4&height=120&section=header"/>
-  
-  ##
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=ff91a4&size=35&center=true&vCenter=true&width=1000&lines=Meu+nome+é+Leticia;Eu+gosto+de+programação+:%29)](https://git.io/typing-svg)
 <div align="center">
-
-  ##
-  <a href="https://github.com/Lelet-Araujo">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Lelet-Araujo&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lelet-Araujo&layout=compact&langs_count=7&theme=radical"/>
+  <img src="./assets/banner.svg" width="100%" alt="Olá, eu sou Leticia, desenvolvedora Full Stack"/>
 </div>
-  
-  ##
 
+## Sobre mim
 
-  
-<table align="center" height="300px" width="300">
-  <tr>
-    <td align="center">
-        <img src="https://skillicons.dev/icons?i=vscode" width="70px" alt="visual studio code icon"/><br>
-        <sub>
-          <b>
-            <pre>VSCode</pre>
-          </b>
-        </sub>
-    </td>
-     <td align="center">
-        <img src="https://skillicons.dev/icons?i=github" width="70px" alt="GitHub icon"/><br>
-        <sub>
-          <b>
-            <pre>GitHub</pre>
-          </b>
-        </sub>
-      </td>
-     <td align="center">
-        <img src="https://skillicons.dev/icons?i=git" width="70px" alt="Git icon"/><br>
-        <sub>
-          <b>
-            <pre>Git</pre>
-          </b>
-        </sub>
-      </td>
-     <td align="center">
-        <img src="https://skillicons.dev/icons?i=mysql" width="70px" alt="Git icon"/><br>
-        <sub>
-          <b>
-            <pre>MySQL</pre>
-          </b>
-        </sub>
-      </td>
-     <td align="center">
-        <img src="https://skillicons.dev/icons?i=md" width="70px" alt="MDicon"/><br>
-        <sub>
-          <b>
-            <pre>MarkDown</pre>
-          </b>
-        </sub>
-      </td>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=discord" width="70px" alt="Discord icon"/><br>
-        <sub>
-          <b>
-            <pre>Discord</pre>
-          </b>
-        </sub>
-      </td>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=photoshop" width="70px" alt="Photoshop icon"/><br>
-        <sub>
-          <b>
-            <pre>Photoshop</pre>
-          </b>
-        </sub>
-      </td>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=html" width="70px" alt="HTML icon"/><br>
-        <sub>
-          <b>
-            <pre>HTML</pre>
-          </b>
-        </sub>
-      </td>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=css" width="70px" alt="CSS icon"/><br>
-        <sub>
-          <b>
-            <pre>CSS</pre>
-          </b>
-        </sub>
-      </td>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=python"  width="70px" alt="Python icon"/><br>
-        <sub>
-          <b>
-            <pre>Python</pre>
-          </b>
-        </sub>
-      </td>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=java" width="70px" alt="Java icon"/><br>
-        <sub>
-          <b>
-            <pre>Java</pre>
-          </b>
-        </sub>
-      </td>
-          <td align="center">
-        <img src="https://skillicons.dev/icons?i=androidstudio" width="70px" alt="AndroidStudio icon"/><br>
-        <sub>
-          <b>
-            <pre>Android Studio</pre>
-          </b>
-        </sub>
-      </td>
-  </tr>
+Sou Leticia Gabriele, desenvolvedora Full Stack. Gosto de programação e de criar ferramentas que resolvem problemas do dia a dia.
+
+## Tecnologias e ferramentas
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,mysql,md&perline=6" alt="Python, Java, HTML, CSS, MySQL e Markdown"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,discord&perline=5" alt="VS Code, Android Studio, Git, GitHub e Discord"/>
+  <img src="https://skillicons.dev/icons?i=photoshop" alt="Photoshop"/>
+</div>
+
+## Projetos em destaque
+
+| Projeto | Descrição | Status |
+| --- | --- | --- |
+| [CounterShiny](https://github.com/Lelet-Araujo/CounterShiny) | Contador de shiny hunts por reconhecimento de texto com OCR local. | Piloto experimental |
+| [CounterShiny-Yolo](https://github.com/Lelet-Araujo/CounterShiny-Yolo) | Detecção visual de Pokémon com YOLO para as Pokédex regionais de FireRed e SoulSilver. | Piloto experimental |
+
+Os dois projetos estão em desenvolvimento e são destinados a testes. O reconhecimento pode apresentar erros e precisa de validação em partidas reais.
+
+<details>
+  <summary>Estatísticas do GitHub</summary>
+  <br/>
+  <div align="center">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Lelet-Araujo&show_icons=true&bg_color=241a35&title_color=ff9cbd&text_color=e7c9eb&icon_color=c4a3ff&hide_border=true" alt="Estatísticas do GitHub"/>
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lelet-Araujo&layout=compact&langs_count=7&bg_color=241a35&title_color=ff9cbd&text_color=e7c9eb&hide_border=true" alt="Linguagens mais usadas"/>
+  </div>
+</details>
