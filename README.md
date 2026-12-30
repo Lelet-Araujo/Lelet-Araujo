@@ -4,25 +4,29 @@
 
 ## Sobre mim
 
-Sou Leticia Gabriele, desenvolvedora Full Stack. Gosto de programação e de criar ferramentas que resolvem problemas do dia a dia.
+Sou **Leticia Gabriele**, desenvolvedora Full Stack. Gosto de programação, de construir interfaces e de transformar ideias em ferramentas úteis.
+
+Atualmente exploro automação, reconhecimento de texto e visão computacional nos meus projetos experimentais.
 
 ## Tecnologias e ferramentas
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,mysql,md&perline=6" alt="Python, Java, HTML, CSS, MySQL e Markdown"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,discord&perline=5" alt="VS Code, Android Studio, Git, GitHub e Discord"/>
-  <img src="https://skillicons.dev/icons?i=photoshop" alt="Photoshop"/>
+  <sub><b>Código</b></sub><br/>
+  <img src="https://skillicons.dev/icons?i=python,java" alt="Python e Java"/><br/><br/>
+  <sub><b>Web e dados</b></sub><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,mysql,md" alt="HTML, CSS, MySQL e Markdown"/><br/><br/>
+  <sub><b>Ferramentas</b></sub><br/>
+  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,discord,photoshop&perline=6" alt="VS Code, Android Studio, Git, GitHub, Discord e Photoshop"/>
 </div>
 
-## Projetos em destaque
+## Projetos em desenvolvimento
 
-| Projeto | Descrição | Status |
-| --- | --- | --- |
-| [CounterShiny](https://github.com/Lelet-Araujo/CounterShiny) | Contador de shiny hunts por reconhecimento de texto com OCR local. | Piloto experimental |
-| [CounterShiny-Yolo](https://github.com/Lelet-Araujo/CounterShiny-Yolo) | Detecção visual de Pokémon com YOLO para as Pokédex regionais de FireRed e SoulSilver. | Piloto experimental |
+Uma família de pilotos para acompanhar shiny hunts.
 
-Os dois projetos estão em desenvolvimento e são destinados a testes. O reconhecimento pode apresentar erros e precisa de validação em partidas reais.
+- [CounterShiny](https://github.com/Lelet-Araujo/CounterShiny) — contagem por reconhecimento de texto.
+- [CounterShiny-Yolo](https://github.com/Lelet-Araujo/CounterShiny-Yolo) — detecção visual de Pokémon.
+
+Ambos são experimentais e estão em fase de testes.
 
 <details>
   <summary>Estatísticas do GitHub</summary>
