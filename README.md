@@ -14,7 +14,7 @@ Atualmente exploro automação, reconhecimento de texto e visão computacional n
   <sub><b>Código</b></sub><br/>
   <img src="https://skillicons.dev/icons?i=python,java" alt="Python e Java"/><br/><br/>
   <sub><b>Web e dados</b></sub><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,react,mysql,md" alt="HTML, CSS, React, MySQL e Markdown"/><br/><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,mysql,md" alt="HTML, CSS, JavaScript, TypeScript, React, MySQL e Markdown"/><br/><br/>
   <sub><b>Ferramentas</b></sub><br/>
   <img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,discord,photoshop&perline=6" alt="VS Code, Android Studio, Git, GitHub, Discord e Photoshop"/>
 </div>
