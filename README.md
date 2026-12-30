@@ -25,11 +25,9 @@ Uma família de pilotos para acompanhar shiny hunts.
 
 Ambos são experimentais e estão em fase de testes.
 
-<details>
-  <summary>Estatísticas do GitHub</summary>
-  <br/>
-  <div align="center">
-    <img width="48%" src="./assets/github-stats.svg" alt="Estatísticas do GitHub"/>
-    <img width="48%" src="./assets/top-languages.svg" alt="Linguagens em repositórios públicos"/>
-  </div>
-</details>
+## Estatísticas do GitHub
+
+<div align="center">
+  <img width="48%" src="./assets/github-stats.svg" alt="Estatísticas do GitHub"/>
+  <img width="48%" src="./assets/top-languages.svg" alt="Linguagens em repositórios públicos"/>
+</div>
