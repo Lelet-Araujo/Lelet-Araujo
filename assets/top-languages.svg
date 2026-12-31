@@ -3,10 +3,10 @@
   <rect x="1" y="1" width="498" height="238" rx="16" fill="#241a35" stroke="#795c87"/>
   <g font-family="Segoe UI, Arial, sans-serif">
     <text x="24" y="37" font-size="22" font-weight="700" fill="#ff9cbd">Linguagens · código público</text>
-    <text x="24" y="65" font-size="15" fill="#e7c9eb">Python</text><text x="475" y="65" text-anchor="end" font-size="15" fill="#ff9cbd">47.0%</text><rect x="24" y="70" width="451" height="4" rx="2" fill="#493452"/><rect x="24" y="70" width="212.2" height="4" rx="2" fill="#ff9cbd"/>
-    <text x="24" y="99" font-size="15" fill="#e7c9eb">JavaScript</text><text x="475" y="99" text-anchor="end" font-size="15" fill="#c4a3ff">23.5%</text><rect x="24" y="104" width="451" height="4" rx="2" fill="#493452"/><rect x="24" y="104" width="106.2" height="4" rx="2" fill="#c4a3ff"/>
-    <text x="24" y="133" font-size="15" fill="#e7c9eb">CSS</text><text x="475" y="133" text-anchor="end" font-size="15" fill="#8cdac4">15.3%</text><rect x="24" y="138" width="451" height="4" rx="2" fill="#493452"/><rect x="24" y="138" width="69.0" height="4" rx="2" fill="#8cdac4"/>
-    <text x="24" y="167" font-size="15" fill="#e7c9eb">Java</text><text x="475" y="167" text-anchor="end" font-size="15" fill="#f6c681">13.0%</text><rect x="24" y="172" width="451" height="4" rx="2" fill="#493452"/><rect x="24" y="172" width="58.6" height="4" rx="2" fill="#f6c681"/>
-    <text x="24" y="201" font-size="15" fill="#e7c9eb">HTML</text><text x="475" y="201" text-anchor="end" font-size="15" fill="#8dbaff">0.6%</text><rect x="24" y="206" width="451" height="4" rx="2" fill="#493452"/><rect x="24" y="206" width="2.9" height="4" rx="2" fill="#8dbaff"/>
+    <text x="24" y="65" font-size="15" fill="#e7c9eb">Python</text><text x="475" y="65" text-anchor="end" font-size="15" fill="#ff9cbd">47.7%</text><rect x="24" y="70" width="451" height="4" rx="2" fill="#493452"/><rect x="24" y="70" width="215.2" height="4" rx="2" fill="#ff9cbd"/>
+    <text x="24" y="99" font-size="15" fill="#e7c9eb">JavaScript</text><text x="475" y="99" text-anchor="end" font-size="15" fill="#c4a3ff">23.2%</text><rect x="24" y="104" width="451" height="4" rx="2" fill="#493452"/><rect x="24" y="104" width="104.8" height="4" rx="2" fill="#c4a3ff"/>
+    <text x="24" y="133" font-size="15" fill="#e7c9eb">CSS</text><text x="475" y="133" text-anchor="end" font-size="15" fill="#8cdac4">15.1%</text><rect x="24" y="138" width="451" height="4" rx="2" fill="#493452"/><rect x="24" y="138" width="68.2" height="4" rx="2" fill="#8cdac4"/>
+    <text x="24" y="167" font-size="15" fill="#e7c9eb">Java</text><text x="475" y="167" text-anchor="end" font-size="15" fill="#f6c681">12.8%</text><rect x="24" y="172" width="451" height="4" rx="2" fill="#493452"/><rect x="24" y="172" width="57.9" height="4" rx="2" fill="#f6c681"/>
+    <text x="24" y="201" font-size="15" fill="#e7c9eb">HTML</text><text x="475" y="201" text-anchor="end" font-size="15" fill="#8dbaff">0.6%</text><rect x="24" y="206" width="451" height="4" rx="2" fill="#493452"/><rect x="24" y="206" width="2.8" height="4" rx="2" fill="#8dbaff"/>
   </g>
 </svg>
